@@ -3,12 +3,18 @@ title: "AI Agentic Engineering Fundamentals"
 active: "courses"
 accent: "#a371f7"
 accentRgb: "163, 113, 247"
+weight: 3
+level: "Intermediate"
+icon: "fa-solid fa-robot"
+tags: ["AI"]
+brief: "AI agents, RAG pipelines, and agentic workflows in Java."
+description: "Learn to design and build AI agents, agentic workflows, RAG pipelines, and multi-agent systems using modern LLM frameworks including Spring AI and Embabel."
 ---
 
 <main>
     <section class="course-hero">
         <div class="container">
-            <a href="/index.html" class="d-inline-flex align-items-center gap-2 mb-4 text-decoration-none" style="color: #8b949e; font-size: 0.875rem;">
+            <a href="/courses.html" class="d-inline-flex align-items-center gap-2 mb-4 text-decoration-none" style="color: #8b949e; font-size: 0.875rem;">
                 <i class="fa-solid fa-arrow-left fa-xs"></i> Back to Courses
             </a>
             <div class="d-flex align-items-center gap-3 mb-4">
@@ -19,13 +25,13 @@ accentRgb: "163, 113, 247"
             <p style="color: #8b949e; max-width: 640px; line-height: 1.7; margin-bottom: 1.75rem;">
                 Learn to design and build AI-powered applications, agents, and multi-agent systems using Java.
                 You'll implement RAG pipelines, function calling, agentic workflows, and production-ready
-                patterns using Spring AI, LangChain4j, and Embabel.
+                patterns using Spring AI and Embabel.
             </p>
             <div class="d-flex flex-wrap gap-4">
-                <div class="meta-item"><i class="fa-solid fa-layer-group"></i><span>10 Modules</span></div>
-                <div class="meta-item"><i class="fa-solid fa-circle-dot"></i><span>58 Topics</span></div>
-                <div class="meta-item"><i class="fa-solid fa-graduation-cap"></i><span>Java Fundamentals required</span></div>
-                <div class="meta-item"><i class="fa-solid fa-robot"></i><span>Spring AI · LangChain4j · Embabel</span></div>
+                <div class="meta-item"><i class="fa-solid fa-layer-group"></i><span>9 Modules</span></div>
+                <div class="meta-item"><i class="fa-solid fa-circle-dot"></i><span>48 Topics</span></div>
+                <div class="meta-item"><i class="fa-solid fa-graduation-cap"></i><span>Core Java knowledge required</span></div>
+                <div class="meta-item"><i class="fa-solid fa-robot"></i><span>Spring AI · Embabel</span></div>
             </div>
         </div>
     </section>
@@ -81,31 +87,11 @@ accentRgb: "163, 113, 247"
                         <div class="accordion-item">
                             <h3 class="accordion-header">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#m3">
-                                    <span class="flex-grow-1">LangChain4j</span>
-                                    <span class="module-badge">5 topics</span>
-                                </button>
-                            </h3>
-                            <div id="m3" class="accordion-collapse collapse" data-bs-parent="#curriculumAccordion">
-                                <div class="accordion-body">
-                                    <ul class="topic-list">
-                                        <li><i class="fa-solid fa-circle"></i> LangChain4j setup & chat models</li>
-                                        <li><i class="fa-solid fa-circle"></i> AI Services & declarative interfaces</li>
-                                        <li><i class="fa-solid fa-circle"></i> Structured prompts with @SystemMessage</li>
-                                        <li><i class="fa-solid fa-circle"></i> Response parsing & type-safe output</li>
-                                        <li><i class="fa-solid fa-circle"></i> Chat memory & message history</li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="accordion-item">
-                            <h3 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#m4">
                                     <span class="flex-grow-1">Tool Use &amp; Function Calling</span>
                                     <span class="module-badge">5 topics</span>
                                 </button>
                             </h3>
-                            <div id="m4" class="accordion-collapse collapse" data-bs-parent="#curriculumAccordion">
+                            <div id="m3" class="accordion-collapse collapse" data-bs-parent="#curriculumAccordion">
                                 <div class="accordion-body">
                                     <ul class="topic-list">
                                         <li><i class="fa-solid fa-circle"></i> Defining tools & @Tool annotation</li>
@@ -120,12 +106,12 @@ accentRgb: "163, 113, 247"
 
                         <div class="accordion-item">
                             <h3 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#m5">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#m4">
                                     <span class="flex-grow-1">RAG — Retrieval Augmented Generation</span>
                                     <span class="module-badge">6 topics</span>
                                 </button>
                             </h3>
-                            <div id="m5" class="accordion-collapse collapse" data-bs-parent="#curriculumAccordion">
+                            <div id="m4" class="accordion-collapse collapse" data-bs-parent="#curriculumAccordion">
                                 <div class="accordion-body">
                                     <ul class="topic-list">
                                         <li><i class="fa-solid fa-circle"></i> Embeddings & semantic similarity</li>
@@ -141,12 +127,12 @@ accentRgb: "163, 113, 247"
 
                         <div class="accordion-item">
                             <h3 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#m6">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#m5">
                                     <span class="flex-grow-1">AI Memory &amp; Context Management</span>
                                     <span class="module-badge">5 topics</span>
                                 </button>
                             </h3>
-                            <div id="m6" class="accordion-collapse collapse" data-bs-parent="#curriculumAccordion">
+                            <div id="m5" class="accordion-collapse collapse" data-bs-parent="#curriculumAccordion">
                                 <div class="accordion-body">
                                     <ul class="topic-list">
                                         <li><i class="fa-solid fa-circle"></i> Conversation memory types — window, summary</li>
@@ -161,12 +147,12 @@ accentRgb: "163, 113, 247"
 
                         <div class="accordion-item">
                             <h3 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#m7">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#m6">
                                     <span class="flex-grow-1">Agentic Workflows</span>
                                     <span class="module-badge">6 topics</span>
                                 </button>
                             </h3>
-                            <div id="m7" class="accordion-collapse collapse" data-bs-parent="#curriculumAccordion">
+                            <div id="m6" class="accordion-collapse collapse" data-bs-parent="#curriculumAccordion">
                                 <div class="accordion-body">
                                     <ul class="topic-list">
                                         <li><i class="fa-solid fa-circle"></i> The agent loop — observe, plan, act</li>
@@ -182,12 +168,12 @@ accentRgb: "163, 113, 247"
 
                         <div class="accordion-item">
                             <h3 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#m8">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#m7">
                                     <span class="flex-grow-1">Multi-Agent Systems with Embabel</span>
                                     <span class="module-badge">5 topics</span>
                                 </button>
                             </h3>
-                            <div id="m8" class="accordion-collapse collapse" data-bs-parent="#curriculumAccordion">
+                            <div id="m7" class="accordion-collapse collapse" data-bs-parent="#curriculumAccordion">
                                 <div class="accordion-body">
                                     <ul class="topic-list">
                                         <li><i class="fa-solid fa-circle"></i> Embabel architecture & goals</li>
@@ -202,12 +188,12 @@ accentRgb: "163, 113, 247"
 
                         <div class="accordion-item">
                             <h3 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#m9">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#m8">
                                     <span class="flex-grow-1">MCP — Model Context Protocol</span>
                                     <span class="module-badge">5 topics</span>
                                 </button>
                             </h3>
-                            <div id="m9" class="accordion-collapse collapse" data-bs-parent="#curriculumAccordion">
+                            <div id="m8" class="accordion-collapse collapse" data-bs-parent="#curriculumAccordion">
                                 <div class="accordion-body">
                                     <ul class="topic-list">
                                         <li><i class="fa-solid fa-circle"></i> MCP protocol overview</li>
@@ -222,12 +208,12 @@ accentRgb: "163, 113, 247"
 
                         <div class="accordion-item">
                             <h3 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#m10">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#m9">
                                     <span class="flex-grow-1">Production AI Applications</span>
                                     <span class="module-badge">5 topics</span>
                                 </button>
                             </h3>
-                            <div id="m10" class="accordion-collapse collapse" data-bs-parent="#curriculumAccordion">
+                            <div id="m9" class="accordion-collapse collapse" data-bs-parent="#curriculumAccordion">
                                 <div class="accordion-body">
                                     <ul class="topic-list">
                                         <li><i class="fa-solid fa-circle"></i> Observability — tracing LLM calls</li>
@@ -247,14 +233,14 @@ accentRgb: "163, 113, 247"
                     <div class="sidebar-card">
                         <h5>Course Details</h5>
                         <div class="sidebar-item"><span class="label">Level</span><span class="value">Intermediate</span></div>
-                        <div class="sidebar-item"><span class="label">Modules</span><span class="value">10</span></div>
-                        <div class="sidebar-item"><span class="label">Topics</span><span class="value">58</span></div>
-                        <div class="sidebar-item"><span class="label">Frameworks</span><span class="value">Spring AI, LangChain4j</span></div>
-                        <div class="sidebar-item"><span class="label">Prerequisites</span><span class="value">Java Fundamentals</span></div>
+                        <div class="sidebar-item"><span class="label">Modules</span><span class="value">9</span></div>
+                        <div class="sidebar-item"><span class="label">Topics</span><span class="value">48</span></div>
+                        <div class="sidebar-item"><span class="label">Frameworks</span><span class="value">Spring AI, Embabel</span></div>
+                        <div class="sidebar-item"><span class="label">Prerequisites</span><span class="value">Core Java</span></div>
                         <hr style="border-color: #30363d; margin: 1.25rem 0;">
                         <h5>What You'll Learn</h5>
                         <ul class="topic-list">
-                            <li><i class="fa-solid fa-circle-check" style="color: #39d353; font-size: 0.75rem;"></i> Build AI applications with Spring AI & LangChain4j</li>
+                            <li><i class="fa-solid fa-circle-check" style="color: #39d353; font-size: 0.75rem;"></i> Build AI applications with Spring AI</li>
                             <li><i class="fa-solid fa-circle-check" style="color: #39d353; font-size: 0.75rem;"></i> Implement RAG pipelines with vector stores</li>
                             <li><i class="fa-solid fa-circle-check" style="color: #39d353; font-size: 0.75rem;"></i> Design agentic workflows with tool use</li>
                             <li><i class="fa-solid fa-circle-check" style="color: #39d353; font-size: 0.75rem;"></i> Build multi-agent systems with Embabel</li>

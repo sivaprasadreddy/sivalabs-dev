@@ -19,4 +19,31 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     });
+
+    // Copy buttons
+    document.querySelectorAll('[data-copy-target]').forEach(button => {
+        const label = button.querySelector('.copy-button-text');
+        const icon = button.querySelector('i');
+        let resetTimer;
+
+        button.addEventListener('click', async () => {
+            const target = document.querySelector(button.dataset.copyTarget);
+            let copied = true;
+            try {
+                await navigator.clipboard.writeText(target.textContent.trim());
+            } catch {
+                // Clipboard unavailable: leave the text selected for manual copying
+                window.getSelection().selectAllChildren(target);
+                copied = false;
+            }
+
+            label.textContent = copied ? 'Copied!' : 'Selected';
+            icon.className = copied ? 'fa-solid fa-check' : 'fa-regular fa-copy';
+            clearTimeout(resetTimer);
+            resetTimer = setTimeout(() => {
+                label.textContent = 'Copy';
+                icon.className = 'fa-regular fa-copy';
+            }, 2000);
+        });
+    });
 });

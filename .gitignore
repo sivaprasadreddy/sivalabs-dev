@@ -1,4 +1,5 @@
 .idea
+.openidea/
 *.iml
 .hugo_build.lock
 .hugo_cache/

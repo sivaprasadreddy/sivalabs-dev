@@ -2,7 +2,10 @@
 
 ## Project Structure & Module Organization
 
-This repository contains the Hugo source for `sivalabs.dev`. Site configuration is in `hugo.toml`. Page content lives in `content/`: the course index is `content/_index.html`, contact is `content/contact.html`, and course detail pages live in `content/courses/`. Shared templates live in `layouts/`, including `layouts/_default/baseof.html` and `layouts/partials/nav.html`. Static assets live in `static/` and are copied to the generated site root. Do not edit `public/`; it is generated output.
+- This repository contains the Hugo source for `sivalabs.dev`. Site configuration is in `hugo.toml`.
+- Page content lives in `content/`: home page services and profile text are in `content/_index.html` (rendered by `layouts/index.html`), the course index is `content/courses/_index.html`, contact is `content/contact.html`, and course detail pages live in `content/courses/`.
+- Course cards are generated from each course's front matter (`weight`, `level`, `icon`, `tags`, `brief`, `description`); tag colors are in `data/tagcolors.toml`.
+- Shared templates live in `layouts/`, including `layouts/_default/baseof.html` and `layouts/partials/nav.html`. - Static assets live in `static/` and are copied to the generated site root. Do not edit `public/`; it is generated output.
 
 ## Build, Test, and Development Commands
 
@@ -30,10 +33,3 @@ Use 4-space indentation in HTML, CSS, JavaScript, and Hugo templates. Keep HTML 
 
 No automated tests are present. Run `hugo --cleanDestinationDir` before handoff to verify templates and content compile. Manually check desktop and mobile widths, navbar collapse behavior, external links, favicon references, course page accordions, topic badges, and the Course Details sidebar.
 
-## Commit & Pull Request Guidelines
-
-Recent commits use short, imperative summaries such as `Add courses` and `Update profile subtitle`. Follow that style: keep the subject concise and describe the user-visible change. Pull requests should include a brief summary, list changed pages, link related issues when applicable, and include screenshots for visual/layout changes.
-
-## Security & Configuration Tips
-
-Do not commit secrets or analytics credentials. Keep CDN URLs intentional and versioned where possible. `uglyURLs = true` preserves existing `.html` URLs, so keep links like `/contact.html` and `/courses/java-fundamentals.html` unless the URL strategy changes intentionally. Preserve root-relative asset paths such as `/favicon.ico`, `/site.webmanifest`, and `/css/site.css`.

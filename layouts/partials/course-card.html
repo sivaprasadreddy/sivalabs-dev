@@ -1,0 +1,11 @@
+<a href="{{ .RelPermalink }}" class="course-card text-decoration-none" style="--course-accent: {{ .Params.accent | safeCSS }}; --course-accent-rgb: {{ .Params.accentRgb | safeCSS }};">
+    <div class="course-icon"><i class="{{ .Params.icon }}"></i></div>
+    <h2 class="course-title">{{ .Title }}</h2>
+    <p class="course-description">{{ .Description }}</p>
+    <div class="course-meta">
+        {{ range .Params.tags }}
+        <span class="badge-custom badge-tag" style="--tag-rgb: {{ index hugo.Data.tagcolors . | default "139, 148, 158" | safeCSS }};">{{ . }}</span>
+        {{ end }}
+        <span class="badge-custom badge-plain">{{ .Params.level }}</span>
+    </div>
+</a>

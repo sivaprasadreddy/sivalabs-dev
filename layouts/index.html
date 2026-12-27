@@ -1,3 +1,77 @@
 {{ define "main" }}
-{{ .Content }}
+<main>
+
+    <!-- Profile -->
+    <section id="about" class="page-hero profile-hero">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-md-4 text-center">
+                    <img src="{{ "siva.png" | relURL }}" alt="K. Siva Prasad Reddy" class="profile-photo" width="500" height="500">
+                </div>
+                <div class="col-md-8 profile-text">
+                    <h1 class="home-title">SivaLabs</h1>
+                    <p class="profile-role">
+                        <span>Founder: K. Siva Prasad Reddy</span>
+                        <span class="champion-badge"><i class="fa-solid fa-award"></i> Java Champion</span>
+                    </p>
+                    {{ .Content }}
+                    <div class="d-flex flex-wrap gap-3 mt-4">
+                        <a href="{{ "contact.html" | relURL }}" class="cta-button">Get in touch</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses -->
+    <section id="courses" class="home-section home-section-alt">
+        <div class="container">
+            <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-4">
+                <h2 class="section-title mb-0">Courses</h2>
+                <a href="{{ "courses.html" | relURL }}" class="text-link mt-0">All course details <i class="fa-solid fa-arrow-right fa-xs"></i></a>
+            </div>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3">
+                {{ with .Site.GetPage "/courses" }}
+                {{ range .RegularPages }}
+                <div class="col">
+                    <a href="{{ .RelPermalink }}" class="course-brief">
+                        <i class="{{ .Params.icon }}" style="color: {{ .Params.accent | safeCSS }};"></i>
+                        <div>
+                            <h3>{{ .Title }}</h3>
+                            <p>{{ .Params.brief }}</p>
+                        </div>
+                    </a>
+                </div>
+                {{ end }}
+                {{ end }}
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="home-section">
+        <div class="container">
+            <h2 class="section-title">Services</h2>
+            <div class="row row-cols-1 row-cols-lg-2 g-4">
+                {{ range .Params.services }}
+                <div class="col">
+                    <div class="service-card" style="--course-accent: rgb({{ .rgb | safeCSS }}); --course-accent-rgb: {{ .rgb | safeCSS }};">
+                        <div class="course-icon"><i class="{{ .icon }}"></i></div>
+                        <h3>{{ .title }}</h3>
+                        <p>{{ .description }}</p>
+                        <ul class="topic-list">
+                            {{ range .items }}
+                            <li><i class="fa-solid fa-check"></i> {{ . }}</li>
+                            {{ end }}
+                        </ul>
+                        <a href="{{ .url | relURL }}" class="text-link">{{ .cta }} <i class="fa-solid fa-arrow-right fa-xs"></i></a>
+                    </div>
+                </div>
+                {{ end }}
+            </div>
+        </div>
+    </section>
+
+</main>
+{{ partial "contact-cta.html" (dict "heading" "Have a project or a team to train?" "text" "Tell us what you are working on and what you need help with.") }}
 {{ end }}
